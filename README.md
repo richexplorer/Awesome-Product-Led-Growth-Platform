@@ -62,7 +62,7 @@ This repository is a curated collection of top-tier **SaaS platforms** and high-
 | **[CommandBar](https://www.commandbar.com/)** | AI-assisted user nudges, command palette search, and copilot assist for rapid feature discovery. | ~$1.8M ARR (Acquired by Amplitude) | $249/month (Standard plan) | Free trial / Demo request available (no free forever plan) |
 | **[Endgame](https://www.endgame.io/)** | Product-led sales platform connecting product usage data to CRM workflows to highlight expansion readiness. | ~$1M ARR ($30M+ Funded) | $1,000/month (Growth plan) | 14-day free trial / Demo access |
 | **[Hopscotch](https://www.hopscotch.club/)** | Light product adoption tool for building interactive onboarding flows and feature announcements. | Bootstrap / Micro-SaaS | $99/month (Starter plan) | 14-day free trial |
-| **[PLG OS](https://www.plgos.com/)** | No-code in-app onboarding flows, checklists, in-app assistance, feedback surveys and gamification widgets for product-led SaaS. | Early stage (not disclosed) | $49/month (Starter plan up to 1,000 MTUs) | Free forever (up to 100 MTUs, 1 component) |
+| **[PLG OS](https://www.plgos.com/)** | Growth components for your SaaS: onboarding, surveys, referrals, gamification and paywalls. Launching soon, join the waitlist. | Early stage (not disclosed) | Not published yet (launching soon) | Waitlist open |
 
 ---
 
